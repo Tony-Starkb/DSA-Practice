@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1020-number-of-enclaves) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Tony-Starkb/DSA-Practice/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Stack
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0187-repeated-dna-sequences) |
 | [0349-intersection-of-two-arrays](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Tony-Starkb/DSA-Practice/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0274-h-index) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Tony-Starkb/DSA-Practice/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Prefix Sum
 |  |
 | ------- |
