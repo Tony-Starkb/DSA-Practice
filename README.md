@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0076-minimum-window-substring) |
 | [0187-repeated-dna-sequences](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0187-repeated-dna-sequences) |
 | [0349-intersection-of-two-arrays](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0389-find-the-difference) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Tony-Starkb/DSA-Practice/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Two Pointers
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0016-3sum-closest) |
 | [0274-h-index](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0389-find-the-difference) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## String
 |  |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0187-repeated-dna-sequences) |
+| [0389-find-the-difference](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0392-is-subsequence) |
 ## Manacher
 |  |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0187-repeated-dna-sequences) |
+| [0389-find-the-difference](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0389-find-the-difference) |
 ## Rolling Hash
 |  |
 | ------- |
