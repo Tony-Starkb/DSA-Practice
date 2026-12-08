@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0125-valid-palindrome) |
+| [0148-sort-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0283-move-zeroes) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0016-3sum-closest) |
+| [0148-sort-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0148-sort-list) |
 | [0274-h-index](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0389-find-the-difference) |
@@ -248,9 +250,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0148-sort-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0148-sort-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Tony-Starkb/DSA-Practice/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Simulation
 |  |
 | ------- |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Tony-Starkb/DSA-Practice/tree/master/2181-merge-nodes-in-between-zeros) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
