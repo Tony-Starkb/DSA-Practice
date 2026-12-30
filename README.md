@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0392-is-subsequence) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Sorting
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0392-is-subsequence) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Manacher
 |  |
 | ------- |
@@ -225,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0135-candy) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Math
 |  |
 | ------- |
@@ -280,4 +284,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tony-Starkb/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Tony-Starkb/DSA-Practice/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 <!---LeetCode Topics End-->
